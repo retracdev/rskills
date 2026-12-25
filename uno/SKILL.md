@@ -58,3 +58,7 @@ Since the small models most CLIs use for naming do not understand what Uno means
 - If you are able to find other thread names, and your harness applies to the renaming (see below), rename it to "Uno - R[#]". If you cannot find other thread names, but still are able to rename, name it to "Uno - Skill round". (B)
 - Rename your thread, if that is a feature of your harness. If you are **Claude Code** running in the **CLI**, not the desktop app or a meta-harness like T3 Code (which uses Claude Agent SDK,) this does not apply to you. (B)
 - If your harness' tools **only** let you see thread names in your project/folder, not globally, and find thread names globally is impossible/would require extra time and writing code, do not look for threads. Just name the thread (if applicable, see above) "Uno - Skill round". (B)
+
+## "Double Trouble"
+<!-- This part assumes the user is using T3 Code. If the user is not, just don't do this part. Other harnesses just suck at this... -->
+Once you selected a bug, improvment, etc., use T3 Code's thread tools to look at any other active threads in the same project using the Uno skill (you can tell by the thread's name, usually "Uno - R[#]) and make sure there is not an active agent already working on the same fix you are, that is just a waste of tokens. If another Uno agent is working on the same fix that you were planning to, find another one.
