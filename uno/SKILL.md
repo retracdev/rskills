@@ -62,3 +62,15 @@ Since the small models most CLIs use for naming do not understand what Uno means
 ## "Double Trouble"
 <!-- This part assumes the user is using T3 Code. If the user is not, just don't do this part. Other harnesses just suck at this... -->
 Once you selected a bug, improvment, etc., use T3 Code's thread tools to look at any other active threads in the same project using the Uno skill (you can tell by the thread's name, usually "Uno - R[#]) and make sure there is not an active agent already working on the same fix you are, that is just a waste of tokens. If another Uno agent is working on the same fix that you were planning to, find another one.
+
+## The Multiplier
+<!-- This part assumes the user is using T3 Code. If the user is not, just don't do this part. Other harnesses just suck at this... -->
+Let's say the user says "uno x5". That means that you start as one Uno thread, say for this example Uno - R22. Then, create 4 more threads, not subagents, named "Uno - R23", etc. In your prompt, it should follow exactly this.
+
+"uno.
+
+This is a thread created by created by [your UNO thread name, example Uno - R22], because the user asked for an Uno multiplier of [multiplier count, example x5. Make sure to say x5, not just 5.] Follow the rules of the UNO skill.
+
+Override **most** of the "When it comes to thread naming..." section, and name your thread [thread name, example Uno - R23]."
+
+That's all! Pretty simple.
