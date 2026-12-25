@@ -52,7 +52,7 @@ lines. Do not replace or omit existing required attribution.
 Since the small models most CLIs use for naming do not understand what Uno means, they usually name the thread something along the line of "Unclear request." Here is how we fix that...
 - First, use T3 Code's tools, look for any other threads with "Uno - R[#]" in it. The [#] means any number, hopefully you get the point. (A)
 - Find the next available number, even if other Uno threads are currently running. The round number counts accross projects and repos. (A)
-- Rename the thread using T3 Code's tools. Say the last Uno thread was "Uno - R224", you would name this thread "Uno - R225".
+- Rename the thread using T3 Code's tools. Say the last Uno thread was "Uno - R224", you would name this thread "Uno - R225". (A)
 --------------------------------
 - See if your harness lets you find other thread names. If so, follow similar steps to (A), just for your harness. (B)
 - If you are able to find other thread names, and your harness applies to the renaming (see below), rename it to "Uno - R[#]". If you cannot find other thread names, but still are able to rename, name it to "Uno - Skill round". (B)
